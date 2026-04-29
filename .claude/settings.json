@@ -1,0 +1,5 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "_doc": "Project settings. Hook paths MUST use ${CLAUDE_PROJECT_DIR}, not relative paths. Add hook registrations under hooks.<event>[].hooks[]. Permissions are usually inherited from ~/.claude/settings.json — only add a project-specific permission here if it differs.",
+  "hooks": {}
+}

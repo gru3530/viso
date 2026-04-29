@@ -1,0 +1,58 @@
+# Claude Code (per scaffold)
+.claude/settings.local.json
+.claude/worktrees/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# IRON: webcam/face data — never commit (public repo)
+captures/
+recordings/
+*.webm
+*.mp4
+*.mov
+*.avi
+*.sidecar.json
+
+# IRON: ML models — distribute separately (size + license)
+models/*.onnx
+models/*.bin
+models/*.tflite
+models/*.pt
+models/*.pth
+models/*.h5
+
+# Image safety: block images by default, whitelist specific public paths
+*.png
+*.jpg
+*.jpeg
+*.gif
+!docs/**/*.png
+!docs/**/*.jpg
+!docs/**/*.gif
+!frontend/public/**/*
+!frontend/src/assets/**/*
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
